@@ -89,7 +89,7 @@ nav.menu a:hover{border-color:var(--lacca)}
 .hero .lead{margin-top:26px;font-size:19px;color:var(--grigio);max-width:540px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .hero-media{grid-column:span 6;position:relative}
-.hero-media img{width:100%;height:600px;object-fit:cover;object-position:62% 55%;border-radius:2px}
+.hero-media img{width:100%;height:600px;object-fit:cover;object-position:center;border-radius:2px}
 .hero-media .quote{position:absolute;left:-28px;bottom:36px;background:var(--lacca);color:#fff;padding:20px 24px;max-width:300px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.45}
 .hero-media .sigillo{position:absolute;top:-22px;right:-14px;width:84px;height:84px;font-size:32px;writing-mode:vertical-rl;letter-spacing:.06em}
 
@@ -133,7 +133,7 @@ section{scroll-margin-top:90px}
 .fonte-text p{margin-top:18px;color:#CFC8BC}
 .fonte .kicker{color:var(--lacca-chiara)}
 .f1{grid-column:span 8;height:420px}
-.f2,.f3{grid-column:span 6;height:300px}
+.f2,.f3,.f4{grid-column:span 4;height:300px}
 .fonte img{width:100%;height:100%;object-fit:cover}
 
 /* maestro */
@@ -198,8 +198,8 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:20px}
   .hero-media .sigillo{right:12px;top:-18px;width:68px;height:68px;font-size:26px}
   .blocchi,.percorsi,.corsi,.duo .wrap,.sostegno .wrap,.contatti .wrap{grid-template-columns:1fr}
   .blocco,.blocco+.blocco{padding:28px 0;border-right:0;border-bottom:1px solid var(--linea)}
-  .fonte-text,.f1,.f2,.f3{grid-column:1 / -1}
-  .f1{height:300px}.f2,.f3{height:240px}
+  .fonte-text,.f1,.f2,.f3,.f4{grid-column:1 / -1}
+  .f1{height:300px}.f2,.f3,.f4{height:260px}
   .maestro-img,.maestro-text{grid-column:1 / -1}
   .maestro-img img{height:460px}
   .sec{padding:76px 0}
@@ -260,9 +260,9 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:20px}
 </div>
 </div>
 <div class="hero-media">
-<img src="assets/chenjiagou-sala.jpg" alt="Il Maestro durante l'allenamento nella sala della Chen Bing Taiji Academy di Chenjiagou, in Cina" width="1440" height="780" fetchpriority="high">
+<img src="assets/cina-tempio.jpg" alt="Il Maestro Fabio De Angelis in una posizione di Tai Chi davanti a un tempio taoista in Cina" width="1000" height="1250" fetchpriority="high">
 <div class="sigillo" aria-hidden="true">水龙</div>
-<p class="quote">Chenjiagou, Cina · alla fonte del Taiji</p>
+<p class="quote">«Ogni gesto, dentro e fuori la palestra, può essere Tai Chi.»</p>
 </div>
 </div>
 </section>
@@ -326,17 +326,18 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:20px}
 <div class="fonte-text">
 <p class="kicker">陈家沟 · Chenjiagou</p>
 <h2>Studiare alla fonte</h2>
-<p>Nel 2023 il Maestro è tornato in Cina, a Chenjiagou, il villaggio dove è nato il Taiji: ha studiato e alloggiato alla Chen Bing International Academy. È questa pratica che porta a Viterbo.</p>
+<p>Il Maestro torna regolarmente in Cina, a Chenjiagou, il villaggio dove è nato il Taiji, per studiare alla Chen Bing Taiji Academy. A ottobre 2026 ha concluso lì il corso di Xinjia Yilu e sciabola. È questa pratica che porta a Viterbo.</p>
 </div>
-<img class="f1" src="assets/chenjiagou-gruppo.jpg" alt="Allenamento collettivo alla Chen Bing Taiji Academy di Chenjiagou" loading="lazy">
-<img class="f2" src="assets/chenjiagou-armi.jpg" alt="Pratica con le armi nella sala dell'accademia di Chenjiagou" loading="lazy">
-<img class="f3" src="assets/chenjiagou-correzioni.jpg" alt="Correzioni durante l'allenamento a Chenjiagou" loading="lazy">
+<img class="f1" src="assets/cina-maestri.jpg" alt="Il Maestro con gli insegnanti e i compagni della Chen Bing Taiji Academy" loading="lazy">
+<img class="f2" src="assets/cina-pagoda.jpg" alt="Pratica davanti al Museo del Taijiquan di Chenjiagou" loading="lazy">
+<img class="f3" src="assets/cina-chenjiagou.jpg" alt="L'ingresso del villaggio di Chenjiagou" loading="lazy">
+<img class="f4" src="assets/cina-diploma.jpg" alt="Certificato della Chen Bing Taiji Academy, ottobre 2026" loading="lazy">
 </div>
 </section>
 
 <section class="sec maestro" id="maestro">
 <div class="wrap">
-<div class="maestro-img"><img src="assets/maestro-qigong.jpg" alt="Il Maestro Fabio De Angelis durante la pratica di Qi Gong con gli allievi" loading="lazy"></div>
+<div class="maestro-img"><img src="assets/cina-museo.jpg" alt="Il Maestro Fabio De Angelis davanti al Museo del Taijiquan in Cina" loading="lazy"></div>
 <div class="maestro-text">
 <p class="kicker">Il Maestro</p>
 <h2>Fabio De Angelis</h2>
@@ -347,7 +348,7 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:20px}
 <div>Dottore Magistrale in Scienze Motorie</div>
 <div>Premio alla Cultura dello Sport Us Acli (2025)</div>
 <div>Maestro di Jeet Kune Do</div>
-<div>Diploma in ayurveda e acupressione, Kathmandu (2025)</div>
+<div>Certificato Chen Bing Taiji Academy, Chenjiagou (2026)</div>
 </div>
 <p class="citazione">«Il respiro inizia il viaggio. L'acqua ne dà forma. Il drago ne è il compimento.»</p>
 </div>
